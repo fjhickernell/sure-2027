@@ -27,17 +27,20 @@ The function f of x gives one customer's simulated waiting time. Mu is the expec
 00:00:51.149 --> 00:00:55.750
 The same idea applies when pricing a financial option or rendering a pixel.
 
-00:00:56.450 --> 00:01:03.338
-Over ten weeks you'll contribute to QMCPy, our open-source Python library for these simulations.
+00:00:56.450 --> 00:01:04.058
+Over ten weeks, explore the frontiers of quasi-Monte Carlo accuracy, flexibility, and applicability.
 
-00:01:04.038 --> 00:01:09.706
-You might implement a sampling method, test it, and compare its accuracy with another method.
+00:01:04.758 --> 00:01:08.132
+Add features and demos that will benefit future users.
 
-00:01:10.406 --> 00:01:14.175
-Which gets closer to a known answer for the same number of runs?
+00:01:08.832 --> 00:01:13.576
+Train an AI to help practitioners use QMCPy with other packages.
 
-00:01:15.450 --> 00:01:19.373
-Share your plots with the team and decide together what to test next.
+00:01:15.450 --> 00:01:19.219
+Work with a team of students, alumni, and faculty.
 
-00:01:20.073 --> 00:01:25.300
-If the results support it, you could present at a conference or coauthor a research paper.
+00:01:19.919 --> 00:01:22.473
+Learn how to write production-quality code.
+
+00:01:23.173 --> 00:01:28.476
+If your results are significant, you could present them at a conference or coauthor a paper.

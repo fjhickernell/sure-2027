@@ -18,11 +18,12 @@ The same idea applies when pricing a financial option or rendering a pixel.
 
 ## 0:56–1:15 · Contribute to QMCPy
 
-Over ten weeks you'll contribute to QMCPy, our open-source Python library for these simulations.
-You might implement a sampling method, test it, and compare its accuracy with another method.
-Which gets closer to a known answer for the same number of runs?
+Over ten weeks, explore the frontiers of quasi-Monte Carlo accuracy, flexibility, and applicability.
+Add features and demos that will benefit future users.
+Train an AI to help practitioners use QMCPy with other packages.
 
-## 1:15–1:30 · Join a research team
+## 1:15–1:30 · What you’ll gain this summer
 
-Share your plots with the team and decide together what to test next.
-If the results support it, you could present at a conference or coauthor a research paper.
+Work with a team of students, alumni, and faculty.
+Learn how to write production-quality code.
+If your results are significant, you could present them at a conference or coauthor a paper.

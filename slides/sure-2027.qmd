@@ -49,7 +49,8 @@ predict the error for every integrand.
 
 ## What do $f$ and $\mu$ represent?
 
-For inputs $\vx$, $f(\vx)$ is one model output. The expected value $\mu=\Ex[f(\vX)]$ averages that output over possible inputs.
+- For inputs $\vx$, $f(\vx)$ is one model output
+- The expected value $\mu=\Ex[f(\vX)]$ averages that output over possible inputs
 
 <div class="sure-applications">
 <a class="application" href="https://www.pexels.com/photo/numbers-on-monitor-534216/" target="_blank" rel="noopener" title="Pexels" aria-label="Finance — image source"><img src="../assets/applications/financialmarkets.jpg" alt="Finance: Stock-market display"></a>
@@ -68,26 +69,24 @@ For inputs $\vx$, $f(\vx)$ is one model output. The expected value $\mu=\Ex[f(\v
 
 QMCPy is an open-source Python library for Monte Carlo and quasi-Monte Carlo computation.
 
-- [Choose a sampling method.]{.alert} Implement and test a method, or evaluate one that QMCPy already offers.
-- [Compare accuracy at the same cost.]{.alert} Give each method the same number of function evaluations. Check its estimate against a known integral.
-
-::: {.key-point}
-How does the error change as the sample budget grows?
-:::
+- [Explore]{.alert} the frontiers of quasi-Monte Carlo accuracy, flexibility, and applicability.
+- [Add]{.alert} features and demos that will benefit future users.
+- [Train]{.alert} an AI to help practitioners use QMCPy with other packages.
 
 ::: {.notes}
-0:56–1:15. Give a concrete example of a contribution a student can make in ten weeks.
+0:56–1:15. Invite students to explore the mathematics, develop shared software, or investigate how an AI could help practitioners use QMCPy alongside other packages.
 :::
 
-## Ten weeks on a research team
+## What you’ll gain this summer
 
-- [Work with us.]{.alert} Share your code and questions with the team. Show us an example that worked and one that surprised you.
-- [Share what you find.]{.alert} If the research develops further, you may present at a future conference or co-author a paper with the team.
+- [Work]{.alert} with a team of students, alumni, and faculty.
+- [Learn]{.alert} how to write production-quality code.
+- [Present and publish]{.alert} significant results.
 
 ::: {.key-point}
 Questions about the project? [hickernell@illinoistech.edu](mailto:hickernell@illinoistech.edu)
 :::
 
 ::: {.notes}
-1:15–1:30. Invite students who want to contribute to the software to get in touch.
+1:15–1:30. Explain how code review and testing help students write software others can rely on. If the results are significant, students may present at a future conference or co-author a paper.
 :::

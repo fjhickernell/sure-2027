@@ -22,9 +22,13 @@ Think of a queue. One input vector specifies arrivals and service times, and the
 
 ## What you’ll contribute {#research}
 
-Over ten weeks, you’ll join our research team and contribute to **QMCPy**, an open-source Python library for Monte Carlo and quasi-Monte Carlo computation. You might implement a sampling method, write tests for it, and compare its accuracy with existing methods on integrals whose values are known. [Explore QMCPy.](https://qmcpy.org/)
+Over ten weeks, you’ll contribute to [QMCPy](https://qmcpy.org/), our open-source Python research library. The team has three directions for students to pursue.
 
-You’ll bring code, plots, and questions to the team. Together we’ll look for patterns, discuss surprising results, and decide what to try next. If the research progresses far enough, you may present your work at a future conference or co-author a paper.
+- **Explore the frontiers of quasi-Monte Carlo accuracy, flexibility, and applicability.** For example, when you add simulation runs, can you reuse earlier work and still improve the estimate?
+- **Add features and demos that will benefit future users.** Turn a research result into tested code and an example someone else can run.
+- **Train an AI to help practitioners use QMCPy with other packages.** Try it on a real integration task and check whether the code it suggests works.
+
+You’ll work with a team of students, alumni, and faculty. You’ll learn to write production-quality code by testing your changes and asking teammates to review them. If the research yields significant results, you may present them at a conference or co-author a paper.
 
 [Read the short project description.](project-description.txt)
 
