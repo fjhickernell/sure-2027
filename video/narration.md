@@ -1,6 +1,6 @@
 ## 0:00–0:10 · Smarter Monte Carlo Sampling
 
-Smarter Monte Carlo Sampling, by Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi.
+Smarter Monte Carlo Sampling, by Sou-Cheng Choi, Yuhan Ding, and Fred J. Hickernell.
 Can better sample points improve accuracy?
 
 ## 0:10–0:37 · Three ways to sample

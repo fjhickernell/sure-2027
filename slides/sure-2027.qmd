@@ -3,9 +3,9 @@ title: "Smarter Monte Carlo Sampling"
 subtitle: |
   Summer Undergraduate Research Experience 2027<br>Illinois Institute of Technology
 author:
-  - Fred J. Hickernell
-  - Yuhan Ding
   - Sou-Cheng Choi
+  - Yuhan Ding
+  - Fred J. Hickernell
 
 format:
   revealjs:
@@ -14,7 +14,7 @@ format:
       - ../classlib/classlib/quarto/slides/hickernell-slides.scss
       - ../classlib/classlib/quarto/slides/research/research-slides.scss
       - sure-2027.scss
-    footer: "Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi · Illinois Institute of Technology"
+    footer: "Sou-Cheng Choi, Yuhan Ding, and Fred J. Hickernell · Illinois Institute of Technology"
     title-slide-attributes:
       data-notes: "I’m Fred Hickernell. Can smarter sampling make simulations more accurate?"
     auto-stretch: false

@@ -1,7 +1,7 @@
 ---
 title: "Smarter Monte Carlo Sampling"
 subtitle: "Summer Undergraduate Research Experience 2027 · Illinois Institute of Technology"
-author: "Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi"
+author: "Sou-Cheng Choi, Yuhan Ding, and Fred J. Hickernell"
 title-block-banner: false
 description: "Contribute to QMCPy during ten weeks of undergraduate research on how sample placement affects simulation accuracy."
 ---

@@ -1,6 +1,6 @@
 Smarter Monte Carlo Sampling
 Illinois Tech · Summer Undergraduate Research Experience 2027
-Project team: Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi
+Project team: Sou-Cheng Choi, Yuhan Ding, and Fred J. Hickernell
 
 If you can afford only 64 simulation runs, where should you sample? A grid, independent random points, and low-discrepancy points give three ways to choose the inputs. Each design uses the same number of evaluations to estimate an integral. Which choices improve accuracy, and for which problems?
 

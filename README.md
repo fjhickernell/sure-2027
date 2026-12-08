@@ -1,6 +1,6 @@
 # Smarter Monte Carlo Sampling
 
-Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi’s SURE 2027 project at Illinois Tech. [Recruiting website](https://fjhickernell.github.io/sure-2027/).
+Sou-Cheng Choi, Yuhan Ding, and Fred J. Hickernell’s SURE 2027 project at Illinois Tech. [Recruiting website](https://fjhickernell.github.io/sure-2027/).
 
 Open the [VS Code workspace](SURE-2027.code-workspace) to edit all materials. On a fresh clone, run `git submodule update --init --recursive` to install the pinned HickernellAcademicLib. The site uses its shared website settings and CSS. The Reveal.js presentation uses its research slide settings, Sass theme, campus title artwork, and mathematics support.
 
