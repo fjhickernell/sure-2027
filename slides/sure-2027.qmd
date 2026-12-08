@@ -13,6 +13,7 @@ format:
       - simple
       - ../classlib/classlib/quarto/slides/hickernell-slides.scss
       - ../classlib/classlib/quarto/slides/research/research-slides.scss
+      - sure-2027.scss
     footer: "Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi · Illinois Institute of Technology"
     auto-stretch: false
     width: 1600
@@ -37,13 +38,30 @@ For a uniform random point $\vX$ in $[0,1]^d$, our target and estimate are
 ![](../assets/sampling-comparison.png){fig-alt="First two coordinates of 64 six-dimensional points. The regular grid projects to four locations, IID points leave gaps and clusters, and scrambled Sobol′ points cover the square more evenly." width="77%"}
 :::
 
-Each design has 64 points in six dimensions. Only the first two coordinates are shown.
+Each design has [64]{.alert} points in [six]{.alert} dimensions. Only the first two coordinates are shown.
 
 ::: {.notes}
-0:10–0:48. The grid's 64 full points project to four positions. The first
+0:10–0:37. The grid's 64 full points project to four positions. The first
 two coordinates show clusters and gaps for IID sampling and more even
 coverage for the scrambled Sobol′ design. A projection alone does not
 predict the error for every integrand.
+:::
+
+## What do $f$ and $\mu$ represent?
+
+For inputs $\vx$, $f(\vx)$ is one model output. The expected value $\mu=\Ex[f(\vX)]$ averages that output over possible inputs.
+
+<div class="sure-applications">
+<a class="application" href="https://www.pexels.com/photo/numbers-on-monitor-534216/" target="_blank" rel="noopener" title="Pexels" aria-label="Finance — image source"><img src="../assets/applications/financialmarkets.jpg" alt="Finance: Stock-market display"></a>
+<a class="application" href="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/4Fraking42412-920.jpg" target="_blank" rel="noopener" title="USGS-hosted image" aria-label="Engineering — image source"><img src="../assets/applications/4Fraking42412-920.jpg" alt="Engineering: Hydraulic-fracturing well and water-cycle diagram"></a>
+<a class="application" href="https://research.nvidia.com/publication/2023-05_recursive-control-variates-inverse-rendering" target="_blank" rel="noopener" title="NVIDIA Research, Recursive Control Variates for Inverse Rendering" aria-label="Image rendering — image source"><img src="../assets/applications/raytracing.jpg" alt="Image rendering: Ray-traced renderings alongside reference images"></a>
+<a class="application" href="https://www.mdpi.com/2220-9964/13/3/97" target="_blank" rel="noopener" title="ISPRS International Journal of Geo-Information 13(3), 97" aria-label="Bayesian inference — image source"><img src="../assets/applications/bayesian-inference.jpg" alt="Bayesian inference: Disease-model diagram linking four categories of infection"></a>
+<a class="application" href="https://www.v7labs.com/blog/neural-network-architectures-guide" target="_blank" rel="noopener" title="V7 Labs" aria-label="Neural networks — image source"><img src="../assets/applications/neural-network.png" alt="Neural networks: Neural-network diagram"></a>
+<a class="application" href="https://www.flickr.com/photos/disneymike/2090890736" target="_blank" rel="noopener" title="disneymike on Flickr" aria-label="Queues — image source"><img src="../assets/applications/InNOut.jpg" alt="Queues: Workers preparing orders at an In-N-Out counter"></a>
+</div>
+
+::: {.notes}
+0:37–0:56. All six application images come from the November Strategic Sampling seminar. Talk through the finance, engineering, image rendering, Bayesian inference, neural network, and queue examples. For a queue, the model output is one simulated customer’s waiting time and the expected output is the mean waiting time.
 :::
 
 ## Contribute to QMCPy
@@ -58,7 +76,7 @@ How does the error change as the sample budget grows?
 :::
 
 ::: {.notes}
-0:48–1:10. Give a concrete example of a contribution a student can make in ten weeks.
+0:56–1:15. Give a concrete example of a contribution a student can make in ten weeks.
 :::
 
 ## Ten weeks on a research team
@@ -71,5 +89,5 @@ Questions about the project? [hickernell@illinoistech.edu](mailto:hickernell@ill
 :::
 
 ::: {.notes}
-1:10–1:30. Invite students who want to contribute to the software to get in touch.
+1:15–1:30. Invite students who want to contribute to the software to get in touch.
 :::

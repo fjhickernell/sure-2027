@@ -18,7 +18,7 @@ A grid, independent and identically distributed (IID) random points, and a low-d
 
 ![First two coordinates of the regular grid, IID points, and scrambled Sobol′ points. Sixteen grid points overlap at each visible location.](assets/sampling-comparison.png){width=850}
 
-For each design, run the same simulation at its sample points and average the outputs. Which design gives a more accurate estimate of the integral for the same number of evaluations? [See the original example in Fred’s November seminar.](https://fjhickernell.github.io/StrategicSamplingColloquium/slides/StrategicSampling.html#/different-ways-to-place-the-samples)
+Think of a queue. One input vector specifies arrivals and service times, and the model output $f(\boldsymbol{x})$ gives one customer’s wait under those conditions. The quantity $\mu$ is the expected wait over all possible inputs. For each design, run the model at its sample points and average the waiting times. Which design gives a more accurate estimate of the integral for the same number of evaluations? [See the original example in Fred’s November seminar.](https://fjhickernell.github.io/StrategicSamplingColloquium/slides/StrategicSampling.html#/different-ways-to-place-the-samples)
 
 ## What you’ll contribute {#research}
 

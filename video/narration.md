@@ -3,22 +3,26 @@
 Smarter Monte Carlo Sampling, by Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi.
 Can better sample points improve accuracy?
 
-## 0:10–0:48 · Three ways to sample
+## 0:10–0:37 · Three ways to sample
 
-Suppose a simulation takes six inputs, uniformly distributed over the unit cube.
-Its expected output is the integral on the slide. Estimate it by running the simulation at each sample point and averaging the outputs.
-Each design has sixty-four points. We're seeing only their first two coordinates.
-The grid shows four locations because sixteen points overlap at each one in this view.
+With inputs uniform on the unit cube, a simulation's expected output is an integral.
+We estimate it by averaging the outputs at sample points.
+Here are two coordinates of sixty-four points in six dimensions. The grid collapses to four visible locations.
 Independent random points leave gaps and clusters. Low-discrepancy points spread out more evenly.
-Which design gives the most accurate estimate for the same amount of work?
 
-## 0:48–1:10 · Contribute to QMCPy
+## 0:37–0:56 · What do f and μ represent?
 
-You'll spend ten weeks contributing to QMCPy, our open-source Python library for these simulations.
-You might implement a sampling method, write tests to check it, and compare it with another method.
-Give them the same number of simulation runs. Does one consistently get closer to a known answer?
+Imagine a queue. The inputs describe one scenario for arrivals and service.
+The function f of x gives one customer's simulated waiting time. Mu is the expected wait over possible scenarios.
+The same idea applies when pricing a financial option or rendering a pixel.
 
-## 1:10–1:30 · Join a research team
+## 0:56–1:15 · Contribute to QMCPy
 
-Bring your plots and questions to the research team. Together we'll look for patterns, discuss surprises, and decide what to try next.
-If the results support it, you could present the work at a conference or coauthor a research paper.
+Over ten weeks you'll contribute to QMCPy, our open-source Python library for these simulations.
+You might implement a sampling method, test it, and compare its accuracy with another method.
+Which gets closer to a known answer for the same number of runs?
+
+## 1:15–1:30 · Join a research team
+
+Share your plots with the team and decide together what to test next.
+If the results support it, you could present at a conference or coauthor a research paper.

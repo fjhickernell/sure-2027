@@ -26,8 +26,8 @@ def main():
         ax.set_facecolor(paper)
         ax.set(xlim=(0, 1), ylim=(0, 1), aspect="equal",
                xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
-        ax.set_xticklabels(["0", "½", "1"])
-        ax.set_yticklabels(["0", "½", "1"])
+        ax.set_xticklabels(["0", "0.5", "1"])
+        ax.set_yticklabels(["0", "0.5", "1"])
         ax.set_axisbelow(True)
         ax.grid(color="#CFD4D0", linewidth=0.6)
         ax.scatter(points[:, 0], points[:, 1], s=23, color="#205B9F", alpha=0.78,
@@ -36,9 +36,9 @@ def main():
             spine.set_color("#718285")
             spine.set_linewidth(0.8)
         ax.tick_params(labelsize=12, colors=ink, pad=2)
-        ax.set_title(label, fontsize=15, fontweight="bold", color=ink, pad=6)
-        ax.set_xlabel(r"$x_1$", fontsize=15, color=ink, labelpad=0)
-        ax.set_ylabel(r"$x_2$", fontsize=15, color=ink, labelpad=0)
+        ax.set_title(label, fontsize=15, fontweight="normal", color=ink, pad=6)
+        ax.set_xlabel(r"$x_1$", math_fontfamily="cm", fontsize=15, color=ink, labelpad=0)
+        ax.set_ylabel(r"$x_2$", math_fontfamily="cm", fontsize=15, color=ink, labelpad=0)
     fig.savefig(Path(__file__).resolve().parents[1] / "assets" / "sampling-comparison.png", dpi=210)
     plt.close(fig)
 

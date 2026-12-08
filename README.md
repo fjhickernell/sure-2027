@@ -8,13 +8,13 @@ Open the [VS Code workspace](SURE-2027.code-workspace) to edit all materials. On
 | --- | --- |
 | Student-facing project page | [index.qmd](index.qmd) |
 | Title, project team, and description for submission | [project-description.txt](project-description.txt) |
-| Four-slide presentation | [Quarto source](slides/sure-2027.qmd) and [PDF](slides/sure-2027.pdf) |
+| Five-slide presentation | [Quarto source](slides/sure-2027.qmd) and [PDF](slides/sure-2027.pdf) |
 | Timed recording script | [Narration](video/narration.md) |
 | Captioned video | [MP4](video/smarter-sampling.mp4) and [English captions](video/captions.vtt) |
 
 ## Edit and preview
 
-From the repository root on Fred’s Macs, run `quarto-slides-live sure-2027` (or `qsl all`) to preview the deck and see edits as you save. The source is `slides/sure-2027.qmd`. Run `quarto preview` for the recruiting page. The source for the sampling figure is [scripts/sampling.py](scripts/sampling.py). It uses the same six-dimensional grid, IID, and scrambled Sobol′ designs as [the November 16 seminar](https://fjhickernell.github.io/StrategicSamplingColloquium/).
+From the repository root on Fred’s Macs, run `quarto-slides-live sure-2027` (or `qsl all`) to preview the deck and see edits as you save. The source is `slides/sure-2027.qmd`. Run `quarto preview` for the recruiting page. The source for the sampling figure is [scripts/sampling.py](scripts/sampling.py). It uses the same six-dimensional grid, IID, and scrambled Sobol′ designs as [the November 16 seminar](https://fjhickernell.github.io/StrategicSamplingColloquium/). Use regular-weight panel titles, serif italic axis variables, and decimal midpoint labels (0.5). On the application slide, each image links to its source.
 
 ## Publish and record
 

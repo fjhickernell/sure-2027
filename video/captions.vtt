@@ -6,35 +6,38 @@ Smarter Monte Carlo Sampling, by Fred J. Hickernell, Yuhan Ding, and Sou-Cheng C
 00:00:07.098 --> 00:00:09.750
 Can better sample points improve accuracy?
 
-00:00:10.450 --> 00:00:16.166
-Suppose a simulation takes six inputs, uniformly distributed over the unit cube.
+00:00:10.450 --> 00:00:15.927
+With inputs uniform on the unit cube, a simulation's expected output is an integral.
 
-00:00:16.733 --> 00:00:24.810
-Its expected output is the integral on the slide. Estimate it by running the simulation at each sample point and averaging the outputs.
+00:00:16.627 --> 00:00:20.187
+We estimate it by averaging the outputs at sample points.
 
-00:00:25.378 --> 00:00:30.596
-Each design has sixty-four points. We're seeing only their first two coordinates.
+00:00:20.887 --> 00:00:28.035
+Here are two coordinates of sixty-four points in six dimensions. The grid collapses to four visible locations.
 
-00:00:31.164 --> 00:00:36.276
-The grid shows four locations because sixteen points overlap at each one in this view.
-
-00:00:36.843 --> 00:00:43.051
+00:00:28.735 --> 00:00:34.942
 Independent random points leave gaps and clusters. Low-discrepancy points spread out more evenly.
 
-00:00:43.619 --> 00:00:47.750
-Which design gives the most accurate estimate for the same amount of work?
+00:00:37.450 --> 00:00:42.335
+Imagine a queue. The inputs describe one scenario for arrivals and service.
 
-00:00:48.450 --> 00:00:55.562
-You'll spend ten weeks contributing to QMCPy, our open-source Python library for these simulations.
+00:00:42.941 --> 00:00:50.543
+The function f of x gives one customer's simulated waiting time. Mu is the expected wait over possible scenarios.
 
-00:00:56.262 --> 00:01:01.987
-You might implement a sampling method, write tests to check it, and compare it with another method.
+00:00:51.149 --> 00:00:55.750
+The same idea applies when pricing a financial option or rendering a pixel.
 
-00:01:02.687 --> 00:01:08.666
-Give them the same number of simulation runs. Does one consistently get closer to a known answer?
+00:00:56.450 --> 00:01:03.338
+Over ten weeks you'll contribute to QMCPy, our open-source Python library for these simulations.
 
-00:01:10.450 --> 00:01:18.964
-Bring your plots and questions to the research team. Together we'll look for patterns, discuss surprises, and decide what to try next.
+00:01:04.038 --> 00:01:09.706
+You might implement a sampling method, test it, and compare its accuracy with another method.
 
-00:01:19.664 --> 00:01:25.274
-If the results support it, you could present the work at a conference or coauthor a research paper.
+00:01:10.406 --> 00:01:14.175
+Which gets closer to a known answer for the same number of runs?
+
+00:01:15.450 --> 00:01:19.373
+Share your plots with the team and decide together what to test next.
+
+00:01:20.073 --> 00:01:25.300
+If the results support it, you could present at a conference or coauthor a research paper.
