@@ -15,6 +15,8 @@ format:
       - ../classlib/classlib/quarto/slides/research/research-slides.scss
       - sure-2027.scss
     footer: "Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi · Illinois Institute of Technology"
+    title-slide-attributes:
+      data-notes: "I’m Fred Hickernell. Can smarter sampling make simulations more accurate?"
     auto-stretch: false
     width: 1600
     height: 900
@@ -41,10 +43,7 @@ For a uniform random point $\vX$ in $[0,1]^d$, our target and estimate are
 Each design has [64]{.alert} points in [six]{.alert} dimensions (only the first two coordinates are shown)
 
 ::: {.notes}
-0:10–0:37. The grid's 64 full points project to four positions. The first
-two coordinates show clusters and gaps for IID sampling and more even
-coverage for the scrambled Sobol′ design. A projection alone does not
-predict the error for every integrand.
+Each design uses sixty-four points. Look at the gaps in the random sample.
 :::
 
 ## What do $f$ and $\mu$ represent?
@@ -62,7 +61,7 @@ predict the error for every integrand.
 </div>
 
 ::: {.notes}
-0:37–0:56. All six application images come from the November Strategic Sampling seminar. Talk through the finance, engineering, image rendering, Bayesian inference, neural network, and queue examples. For a queue, the model output is one simulated customer’s waiting time and the expected output is the mean waiting time.
+One simulation gives one customer’s wait. We want the average wait.
 :::
 
 ## Contribute to QMCPy
@@ -74,7 +73,7 @@ QMCPy is an open-source Python library for Monte Carlo and quasi-Monte Carlo com
 - [Train]{.alert} an AI to help practitioners use QMCPy with other packages
 
 ::: {.notes}
-0:56–1:15. Invite students to explore the mathematics, develop shared software, or investigate how an AI could help practitioners use QMCPy alongside other packages.
+You’ll build features and demos for QMCPy, our open-source Python library.
 :::
 
 ## What you’ll gain in summer 2027 {#what-youll-gain-this-summer}
@@ -89,5 +88,5 @@ Questions? Contact me at [hickernell@illinoistech.edu](mailto:hickernell@illinoi
 :::
 
 ::: {.notes}
-1:15–1:30. Explain how code review and testing help students write software others can rely on. If the results are significant, students may present at a future conference or co-author a paper.
+Join us in summer 2027 to write research software and use AI to advance theory.
 :::

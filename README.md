@@ -9,7 +9,8 @@ Open the [VS Code workspace](SURE-2027.code-workspace) to edit all materials. On
 | Student-facing project page | [index.qmd](index.qmd) |
 | Title, project team, and description for submission | [project-description.txt](project-description.txt) |
 | Five-slide presentation | [Quarto source](slides/sure-2027.qmd) and [PDF](slides/sure-2027.pdf) |
-| Timed recording script | [Narration](video/narration.md) |
+| Personal recording | [60-word recording card](video/recording-card.md) |
+| Guide video transcript | [Timed narration](video/narration.md) |
 | Captioned video | [MP4](video/smarter-sampling.mp4) and [English captions](video/captions.vtt) |
 
 ## Edit and preview
@@ -29,7 +30,7 @@ cp slides/_site/sure-2027.html _site/slides/
 
 To refresh the PDF after editing the deck, open the rendered slides in Chrome with `?print-pdf` appended to the URL. Print with background graphics enabled, browser headers and footers off, and save as `slides/sure-2027.pdf`.
 
-The current recording uses a computer-generated guide voice. To record a personal version, present the slides using the [timed script](video/narration.md). Update the MP4, captions, transcript, and voice credit together.
+The current recording uses a computer-generated guide voice. To record a personal version, use the [recording card](video/recording-card.md) or press **S** in the HTML deck to open the same five cues in Presenter View. Share the audience window for the recording. Update the MP4, captions, transcript, and voice credit together.
 
 To regenerate the guide recording on macOS with Poppler and FFmpeg, run these commands from the repository root after exporting the PDF:
 
