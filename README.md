@@ -1,33 +1,41 @@
 # Smarter Monte Carlo Sampling
 
-A standalone recruiting site for Fred Hickernell and Yuhan Ding’s 2027 Illinois Tech Summer Undergraduate Research Experience project. [View the site](https://fjhickernell.github.io/sure-2027/).
+Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi’s SURE 2027 project at Illinois Tech. [Recruiting website](https://fjhickernell.github.io/sure-2027/).
 
-## Edit the draft
+Open the [VS Code workspace](SURE-2027.code-workspace) to edit all materials. On a fresh clone, run `git submodule update --init --recursive` to install the pinned HickernellAcademicLib. The site uses its shared website settings and CSS. The Reveal.js presentation uses its research slide settings, Sass theme, campus title artwork, and mathematics support.
 
 | Material | Source |
 | --- | --- |
 | Student-facing project page | [index.qmd](index.qmd) |
-| Title, advisers and short description for submission | [project-description.txt](project-description.txt) |
-| Four-slide presentation | [Beamer source](slides/sure-2027.tex) and [PDF](slides/sure-2027.pdf) |
+| Title, project team, and description for submission | [project-description.txt](project-description.txt) |
+| Four-slide presentation | [Quarto source](slides/sure-2027.qmd) and [PDF](slides/sure-2027.pdf) |
 | Timed recording script | [Narration](video/narration.md) |
-| Video and captions | [MP4](video/smarter-sampling.mp4) and [English captions](video/captions.vtt) |
+| Captioned video | [MP4](video/smarter-sampling.mp4) and [English captions](video/captions.vtt) |
 
-The introduction currently uses a computer-generated guide voice. To record a personal version, present the four slides while reading the timed script. Replace the MP4 and English captions together, and update the transcript and voice credit on the site.
+## Edit and preview
 
-Run `quarto preview` from the repository root while editing. Run `quarto render` to build the site in `_site/`. Pushing to `main` rebuilds and publishes it on GitHub Pages.
+From the repository root on Fred’s Macs, run `quarto-slides-live sure-2027` (or `qsl all`) to preview the deck and see edits as you save. The source is `slides/sure-2027.qmd`. Run `quarto preview` for the recruiting page. The source for the sampling figure is [scripts/sampling.py](scripts/sampling.py). It uses the same six-dimensional grid, IID, and scrambled Sobol′ designs as [the November 16 seminar](https://fjhickernell.github.io/StrategicSamplingColloquium/).
 
-## Rebuild the slides and guide recording
+## Publish and record
 
-From `slides/`, run `latexmk -pdf sure-2027.tex`. The comparison figure is shared with the website. To regenerate it with NumPy, SciPy, and Matplotlib, run `python3 scripts/sampling.py` from the repository root.
+GitHub Pages builds both the site and HTML slides when changes reach `main`. A local production build follows the same steps:
 
-To rebuild the guide recording on macOS, install Poppler and FFmpeg, then run the following from the repository root. A fresh temporary directory holds the slide frames.
+```sh
+quarto render
+quarto render slides
+mkdir -p _site/slides
+cp slides/_site/sure-2027.html _site/slides/
+```
+
+To refresh the PDF after editing the deck, open the rendered slides in Chrome with `?print-pdf` appended to the URL. Print with background graphics enabled, browser headers and footers off, and save as `slides/sure-2027.pdf`.
+
+The current recording uses a computer-generated guide voice. To record a personal version, present the slides using the [timed script](video/narration.md). Update the MP4, captions, transcript, and voice credit together.
+
+To regenerate the guide recording on macOS with Poppler and FFmpeg, run these commands from the repository root after exporting the PDF:
 
 ```sh
 frames_dir=$(mktemp -d)
 pdftoppm -scale-to-x 1280 -scale-to-y 720 -png slides/sure-2027.pdf "$frames_dir/frame"
 python3 scripts/render_video.py video/narration.md "$frames_dir" video
 cp "$frames_dir/frame-1.png" assets/video-poster.png
-quarto render
 ```
-
-Each timing heading in the script sets the interval for one slide. Each line of narration produces one caption cue.

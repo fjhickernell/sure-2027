@@ -21,9 +21,16 @@ jobs:
       url: ${{ steps.publish.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: recursive
       - uses: quarto-dev/quarto-actions/setup@v2
       - uses: actions/configure-pages@v5
-      - run: quarto render
+      - name: Build the website and the branded slide deck
+        run: |
+          quarto render
+          quarto render slides
+          mkdir -p _site/slides
+          cp slides/_site/sure-2027.html _site/slides/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

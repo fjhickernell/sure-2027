@@ -1,28 +1,24 @@
-## 0:00–0:12 · Smarter Monte Carlo Sampling
+## 0:00–0:10 · Smarter Monte Carlo Sampling
 
-How much can you learn from just sixty-four samples?
-Explore that question with Fred Hickernell and Yuhan Ding at Illinois Tech this summer.
+Smarter Monte Carlo Sampling, by Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi.
+Can better sample points improve accuracy?
 
-## 0:12–0:43 · One square, two estimates
+## 0:10–0:48 · Three ways to sample
 
-Imagine a quarter circle inside a unit square.
-To estimate its area, place sixty-four points in the square and count the ones inside the curve.
-Fifty-five random points landed inside on the left.
-On the right, the more evenly spread sample put fifty-one inside.
-Divide each count by sixty-four.
-The second estimate comes closer to the true area, pi over four.
-Will that hold up on another problem?
+Suppose a simulation takes six inputs, uniformly distributed over the unit cube.
+Its expected output is the integral on the slide. Estimate it by running the simulation at each sample point and averaging the outputs.
+Each design has sixty-four points. We're seeing only their first two coordinates.
+The grid shows four locations because sixteen points overlap at each one in this view.
+Independent random points leave gaps and clusters. Low-discrepancy points spread out more evenly.
+Which design gives the most accurate estimate for the same amount of work?
 
-## 0:43–1:12 · What you could investigate
+## 0:48–1:10 · Contribute to QMCPy
 
-Now imagine that each point represents an expensive simulation run.
-How much accuracy could you gain with the same budget?
-You could change the number of points, try a different problem, and compare the errors.
-You'll have software to build on, with QMCPy in Python or GAIL in MATLAB.
-Your challenge is to explain when spreading points out helps, and where that advantage fades.
+You'll spend ten weeks contributing to QMCPy, our open-source Python library for these simulations.
+You might implement a sampling method, write tests to check it, and compare it with another method.
+Give them the same number of simulation runs. Does one consistently get closer to a known answer?
 
-## 1:12–1:30 · Join the team
+## 1:10–1:30 · Join a research team
 
-Illinois Tech's Summer Undergraduate Research Experience runs for ten weeks in Chicago.
-Students receive five hundred fifty dollars a week and free campus housing.
-Visit the SURE program page to apply by January thirty-first.
+Bring your plots and questions to the research team. Together we'll look for patterns, discuss surprises, and decide what to try next.
+If the results support it, you could present the work at a conference or coauthor a research paper.

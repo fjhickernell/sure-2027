@@ -4,23 +4,38 @@ project:
   render:
     - index.qmd
   resources:
-    - "assets/**"
-    - "slides/*.pdf"
-    - "video/*.mp4"
-    - "video/*.vtt"
-    - "project-description.txt"
+    - assets/**
+    - slides/sure-2027.pdf
+    - video/smarter-sampling.mp4
+    - video/captions.vtt
+    - project-description.txt
+    - classlib/classlib/quarto/assets/mathjax/**
+
+metadata-files:
+  - classlib/classlib/quarto/website/hickernell-website.yml
+  - classlib/classlib/quarto/metadata/hickernell-texts.yml
 
 website:
   title: "Illinois Tech SURE 2027"
   site-url: "https://fjhickernell.github.io/sure-2027/"
-  search: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Project
+      - href: slides/sure-2027.html
+        text: Slides
+      - href: index.qmd#video
+        text: Video
+    right:
+      - text: Repository
+        icon: github
+        href: https://github.com/fjhickernell/sure-2027
+  page-footer:
+    left: "Illinois Institute of Technology · Summer Undergraduate Research Experience"
 
 format:
   html:
-    theme: none
-    minimal: true
-    css: styles.css
-    toc: false
-    anchor-sections: false
-    html-math-method: plain
-    lang: en
+    css: classlib/classlib/quarto/website/hickernell-website.css
+    include-in-header:
+      - classlib/classlib/quarto/slides/hickernell-latex-macros.js
+    link-external-newwindow: true

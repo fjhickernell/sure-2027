@@ -1,92 +1,58 @@
 ---
-pagetitle: "Smarter Monte Carlo Sampling"
-description: "Explore how the placement of sample points changes the accuracy of a simulation. A summer undergraduate research project with Fred Hickernell and Yuhan Ding at Illinois Tech."
+title: "Smarter Monte Carlo Sampling"
+subtitle: "Summer Undergraduate Research Experience 2027 · Illinois Institute of Technology"
+author: "Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi"
+title-block-banner: false
+description: "Contribute to QMCPy during ten weeks of undergraduate research on how sample placement affects simulation accuracy."
 ---
 
+::: {.key-point}
+If you can afford only 64 simulation runs, where should you sample?
+:::
+
+[View the slides](slides/sure-2027.html) · [Download the slide deck (PDF)](slides/sure-2027.pdf) · [Watch the 90-second video](#video)
+
+## Three ways to place the points {#sampling}
+
+A grid, independent and identically distributed (IID) random points, and a low-discrepancy sequence give three ways to choose the inputs. Each design below uses 64 points in six dimensions. You see only the first two coordinates, so the 64 grid points overlap at four locations.
+
+![First two coordinates of the regular grid, IID points, and scrambled Sobol′ points. Sixteen grid points overlap at each visible location.](assets/sampling-comparison.png){width=850}
+
+For each design, run the same simulation at its sample points and average the outputs. Which design gives a more accurate estimate of the integral for the same number of evaluations? [See the original example in Fred’s November seminar.](https://fjhickernell.github.io/StrategicSamplingColloquium/slides/StrategicSampling.html#/different-ways-to-place-the-samples)
+
+## What you’ll contribute {#research}
+
+Over ten weeks, you’ll join our research team and contribute to **QMCPy**, an open-source Python library for Monte Carlo and quasi-Monte Carlo computation. You might implement a sampling method, write tests for it, and compare its accuracy with existing methods on integrals whose values are known. [Explore QMCPy.](https://qmcpy.org/)
+
+You’ll bring code, plots, and questions to the team. Together we’ll look for patterns, discuss surprising results, and decide what to try next. If the research progresses far enough, you may present your work at a future conference or co-author a paper.
+
+[Read the short project description.](project-description.txt)
+
+## The project in 90 seconds {#video}
+
 ```{=html}
-<a class="skip" href="#project">Skip to project</a>
-<header class="mast">
-  <div class="wrap">
-    <a class="wordmark" href="#project">Illinois Tech · SURE 2027</a>
-    <nav aria-label="Sections">
-      <a href="#research">Research</a>
-      <a href="#introduction">Video</a>
-      <a href="#apply">Apply</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-<section id="project" class="hero wrap" aria-labelledby="project-title">
-  <header class="quarto-title-block">
-    <h1 id="project-title">Smarter Monte Carlo Sampling</h1>
-    <p class="lead">If you can afford only 64 simulation runs, where should you sample?</p>
-    <p class="byline">A summer research project with <strong>Fred Hickernell</strong> and <strong>Yuhan Ding</strong> in Chicago.</p>
-    <div class="actions">
-      <a class="primary" href="#introduction">Watch the 90-second introduction</a>
-      <a href="slides/sure-2027.pdf">View the slides (PDF)</a>
-    </div>
-  </header>
-  <figure>
-    <img src="assets/sampling-comparison.png" alt="Two unit squares with a quarter disk. Of 64 points, 55 fall inside with independent random sampling and 51 with scrambled Sobol’ sampling.">
-    <figcaption>The fraction inside each quarter disk estimates its area. The exact value is π/4, about 0.785. Which sample comes closer?</figcaption>
-  </figure>
-</section>
-
-<section id="research" class="band" aria-labelledby="research-title">
-  <div class="wrap content-grid">
-    <h2 id="research-title">What would you investigate?</h2>
-    <div>
-      <p>The two panels use the same number of points. In this example, the more evenly spread points give the closer estimate. Change the problem or draw a fresh sample. How often does the advantage hold up?</p>
-      <p>You could use <a href="https://qmcpy.org/">QMCPy in Python</a> or <a href="https://gailgithub.github.io/GAIL_Dev/">GAIL in MATLAB</a> to run the comparison, increase the sample size, and plot how the error changes. One possible next question is how to sample a function whose largest values are concentrated in a tiny region.</p>
-      <a href="project-description.txt">Read the short project description</a>
-    </div>
-  </div>
-</section>
-
-<section id="introduction" class="band media-band" aria-labelledby="video-title">
-  <div class="wrap media-grid">
-    <div>
-      <h2 id="video-title">The project in 90 seconds</h2>
-      <p>See how counting dots in a square leads to an experiment you could run this summer.</p>
-      <p>Draft video with computer-generated narration.</p>
-      <a href="slides/sure-2027.pdf">Open the slide deck (PDF)</a>
-    </div>
-    <div>
-      <video controls playsinline preload="metadata" poster="assets/video-poster.png" aria-label="Smarter Monte Carlo Sampling project introduction">
-        <source src="video/smarter-sampling.mp4" type="video/mp4">
-        <track kind="captions" label="English" srclang="en" src="video/captions.vtt" default>
-        <a href="video/smarter-sampling.mp4">Download the video</a>
-      </video>
-      <details>
-        <summary>Read the transcript</summary>
+<video controls playsinline preload="metadata" poster="assets/video-poster.png" aria-label="Smarter Monte Carlo Sampling" style="display:block;width:100%;max-width:880px;aspect-ratio:16/9">
+  <source src="video/smarter-sampling.mp4" type="video/mp4">
+  <track kind="captions" label="English" srclang="en" src="video/captions.vtt" default>
+  <a href="video/smarter-sampling.mp4">Download the video</a>
+</video>
 ```
+
+Draft video with computer-generated narration. [Download the MP4.](video/smarter-sampling.mp4)
+
+::: {.callout-note collapse="true" title="Read the transcript"}
 
 {{< include video/narration.md >}}
 
-```{=html}
-      </details>
-    </div>
-  </div>
-</section>
+:::
 
-<section id="apply" class="band" aria-labelledby="apply-title">
-  <div class="wrap content-grid">
-    <div>
-      <h2 id="apply-title">Apply for summer 2027</h2>
-      <p>Summer Undergraduate Research Experience (SURE)<br>Illinois Institute of Technology · Chicago</p>
-    </div>
-    <div>
-      <dl class="facts">
-        <div><dt>Deadline</dt><dd>January 31, 2027</dd></div>
-        <div><dt>Support</dt><dd>Ten weeks at $550 per week, plus free campus housing.</dd></div>
-        <div><dt>Eligibility</dt><dd>Undergraduates who are U.S. citizens or permanent residents.</dd></div>
-        <div><dt>Preparation</dt><dd>Calculus, differential equations, linear algebra, and some programming. For this project, experience with Python or MATLAB is helpful.</dd></div>
-      </dl>
-      <a class="primary" href="https://www.iit.edu/research/student-research/sure-summer-undergraduate-research-experience">Visit the official SURE program page</a>
-    </div>
-  </div>
-</section>
-</main>
-<footer><div class="wrap">Project questions · <a href="mailto:hickernell@illinoistech.edu">Fred Hickernell</a> &nbsp; | &nbsp; Program questions · <a href="mailto:yding2@illinoistech.edu">Yuhan Ding</a></div></footer>
-```
+## Apply for summer 2027 {#apply}
+
+| | |
+|:--|:--|
+| **Application deadline** | January 31, 2027 |
+| **Support** | Ten weeks at $550 per week, plus free campus housing in Chicago. |
+| **Eligibility** | Undergraduates who are U.S. citizens or permanent residents. |
+| **Preparation** | Calculus, differential equations, linear algebra, and some programming. Experience with Python is helpful for this project. |
+
+See the [official Illinois Tech SURE program page](https://www.iit.edu/research/student-research/sure-summer-undergraduate-research-experience) for application information. For project questions, contact [Fred Hickernell](mailto:hickernell@illinoistech.edu). For program questions, contact [Yuhan Ding](mailto:yding2@illinoistech.edu).

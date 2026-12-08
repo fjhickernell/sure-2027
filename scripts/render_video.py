@@ -99,8 +99,9 @@ def encode(script, frames, out):
             room = target - speech_time
             if room < .35:
                 raise ValueError(f'Shorten slide {i} or extend its allotted time; cue exceeds this slide.')
-            between = min(.7, max(.12, (room - .5) / max(1,len(lines)-1)))
-            lead = min(.55, room / 3)
+            lead = min(.45, room / 4)
+            tail = min(.25, room / 4)
+            between = min(.7, (room - lead - tail) / max(1, len(lines)-1))
             position = round((start + lead) * SAMPLE_RATE) * 2
             for line, voice in zip(lines, voices):
                 end = position + len(voice)

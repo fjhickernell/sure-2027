@@ -1,7 +1,7 @@
 Smarter Monte Carlo Sampling
 Illinois Tech · Summer Undergraduate Research Experience 2027
-Advisers: Fred Hickernell and Yuhan Ding
+Project team: Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi
 
-If you can afford only 64 simulation runs, where should you sample? Think of estimating the area of a quarter disk by counting the points that land inside it. You could scatter points at random or deliberately spread them across the square. Both estimates cost the same. Which one can you trust, and how would you tell?
+If you can afford only 64 simulation runs, where should you sample? A grid, independent random points, and low-discrepancy points give three ways to choose the inputs. Each design uses the same number of evaluations to estimate an integral. Which choices improve accuracy, and for which problems?
 
-In this project, you’ll investigate that question for integrals and expected values. Working in Python with QMCPy or in MATLAB with GAIL, you can compare sampling methods, measure how their errors change as the number of points grows, and explain where each method works well. One possible extension is to study problems whose largest values hide in a small part of the sampling region.
+Over ten weeks, you’ll work on that question with a research team and contribute to QMCPy, an open-source Python library for quasi-Monte Carlo methods. You might implement a sampling method, write tests, and compare its accuracy with existing methods. You’ll discuss the results with teammates and revise your code as you learn what works. If the research progresses far enough, you may present your work at a future conference or co-author a paper.

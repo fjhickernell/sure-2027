@@ -1,0 +1,75 @@
+---
+title: "Smarter Monte Carlo Sampling"
+subtitle: |
+  Summer Undergraduate Research Experience 2027<br>Illinois Institute of Technology
+author:
+  - Fred J. Hickernell
+  - Yuhan Ding
+  - Sou-Cheng Choi
+
+format:
+  revealjs:
+    theme:
+      - simple
+      - ../classlib/classlib/quarto/slides/hickernell-slides.scss
+      - ../classlib/classlib/quarto/slides/research/research-slides.scss
+    footer: "Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi · Illinois Institute of Technology"
+    auto-stretch: false
+    width: 1600
+    height: 900
+    html-math-method:
+      method: mathjax
+      url: ../classlib/classlib/quarto/assets/mathjax/tex-svg-full.js
+    include-before-body:
+      - ../classlib/classlib/quarto/slides/hickernell-reveal-mathjax3.html
+---
+
+## How should we place the sample points?
+
+For a uniform random point $\vX$ in $[0,1]^d$, our target and estimate are
+
+\begin{equation*}
+\mu = \Ex[f(\vX)] = \int_{[0,1]^d} f(\vx)\,\mathrm{d}\vx,
+\qquad \widehat{\mu}_n = \frac{1}{n}\sum_{i=1}^n f(\vx_i).
+\end{equation*}
+
+::: {style="text-align: center"}
+![](../assets/sampling-comparison.png){fig-alt="First two coordinates of 64 six-dimensional points. The regular grid projects to four locations, IID points leave gaps and clusters, and scrambled Sobol′ points cover the square more evenly." width="77%"}
+:::
+
+Each design has 64 points in six dimensions. Only the first two coordinates are shown.
+
+::: {.notes}
+0:10–0:48. The grid's 64 full points project to four positions. The first
+two coordinates show clusters and gaps for IID sampling and more even
+coverage for the scrambled Sobol′ design. A projection alone does not
+predict the error for every integrand.
+:::
+
+## Contribute to QMCPy
+
+QMCPy is an open-source Python library for Monte Carlo and quasi-Monte Carlo computation.
+
+- [Choose a sampling method.]{.alert} Implement and test a method, or evaluate one that QMCPy already offers.
+- [Compare accuracy at the same cost.]{.alert} Give each method the same number of function evaluations. Check its estimate against a known integral.
+
+::: {.key-point}
+How does the error change as the sample budget grows?
+:::
+
+::: {.notes}
+0:48–1:10. Give a concrete example of a contribution a student can make in ten weeks.
+:::
+
+## Ten weeks on a research team
+
+- [Work with us.]{.alert} Share your code and questions with the team. Show us an example that worked and one that surprised you.
+- [Share what you find.]{.alert} If the research develops further, you may present at a future conference or co-author a paper with the team.
+
+::: {.key-point}
+Questions about the project? [hickernell@illinoistech.edu](mailto:hickernell@illinoistech.edu)
+:::
+
+::: {.notes}
+1:10–1:30. Invite students who want to contribute to the software to get in touch.
+:::

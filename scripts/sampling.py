@@ -1,48 +1,46 @@
-"""Recreate the two 64-point estimates used in the SURE 2027 recruiting slides."""
+"""Reproduce three panels from Fred Hickernell's November 2026 sampling talk.
 
+Original figure and notebook: https://github.com/fjhickernell/StrategicSamplingColloquium/tree/5d7519fd7d5b75611a938158cc3f7f66e6b14229
+Run with Python, NumPy, Matplotlib, and QMCPy 2.4.
+"""
 from pathlib import Path
 
-import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.patches import Wedge
-from scipy.stats import qmc
+import qmcpy as qp
 
 
 def main():
-    # Seed each generator so the website and slides always show the same experiment.
-    random_points = np.random.default_rng(2027).random((64, 2))
-    sobol_points = qmc.Sobol(d=2, scramble=True, seed=2027).random_base2(6)
-    samples = [("Independent random points", random_points),
-               ("Scrambled Sobol’ points", sobol_points)]
+    # Same 64 six-dimensional points and randomizations as the talk notebook.
+    n, d, seed = 64, 6, 565
+    grid = np.array([[0.25 + 0.5 * ((i >> j) & 1) for j in range(d)] for i in range(n)])
+    iid = qp.IIDStdUniform(d, seed=seed).gen_samples(n)
+    sobol = qp.DigitalNetB2(d, randomize="LMS DS", seed=seed).gen_samples(n)
+    assert np.unique(grid[:, :2], axis=0).shape[0] == 4
 
-    paper, ink, teal = "#F9F6EE", "#172E40", "#006F71"
-    mpl.rcParams.update({"font.family": "DejaVu Sans", "text.color": ink,
-                         "pdf.fonttype": 42})
-    figure, axes = plt.subplots(1, 2, figsize=(7.5, 3.1))
-    figure.patch.set_facecolor(paper)
-    figure.subplots_adjust(left=0.035, right=0.965, bottom=0.18, top=0.84, wspace=0.12)
-
-    for axis, (name, points) in zip(axes, samples):
-        inside = np.sum(points ** 2, axis=1) <= 1
-        axis.set(xlim=(0, 1), ylim=(0, 1), aspect="equal", xticks=[], yticks=[])
-        axis.set_facecolor(paper)
-        axis.add_patch(Wedge((0, 0), 1, 0, 90, color="#D8ECE3", zorder=0))
-        theta = np.linspace(0, np.pi / 2, 256)
-        axis.plot(np.cos(theta), np.sin(theta), color=teal, linewidth=1.5)
-        axis.scatter(*points[inside].T, s=14, facecolor=teal, edgecolors="none")
-        axis.scatter(*points[~inside].T, s=13, facecolor=paper, edgecolors=ink, linewidth=0.8)
-        for spine in axis.spines.values():
-            spine.set_color("#7A918D")
+    paper, ink = "#FFFFFF", "#333333"
+    fig, axes = plt.subplots(1, 3, figsize=(10.4, 3.65), layout="constrained")
+    fig.patch.set_facecolor(paper)
+    series = [("Regular grid", grid), ("IID random points", iid), ("Sobol′ (low discrepancy)", sobol)]
+    for ax, (label, points) in zip(axes, series):
+        ax.set_facecolor(paper)
+        ax.set(xlim=(0, 1), ylim=(0, 1), aspect="equal",
+               xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
+        ax.set_xticklabels(["0", "½", "1"])
+        ax.set_yticklabels(["0", "½", "1"])
+        ax.set_axisbelow(True)
+        ax.grid(color="#CFD4D0", linewidth=0.6)
+        ax.scatter(points[:, 0], points[:, 1], s=23, color="#205B9F", alpha=0.78,
+                   edgecolors="none")
+        for spine in ax.spines.values():
+            spine.set_color("#718285")
             spine.set_linewidth(0.8)
-        axis.set_title(name, fontsize=13, fontweight="bold", pad=7)
-        count = int(inside.sum())
-        axis.set_xlabel(f"{count} / {len(points)} ≈ {count / len(points):.3f}", fontsize=14,
-                        color=ink, labelpad=7)
-
-    directory = Path(__file__).resolve().parents[1] / "assets"
-    figure.savefig(directory / "sampling-comparison.png", dpi=220)
-    plt.close(figure)
+        ax.tick_params(labelsize=12, colors=ink, pad=2)
+        ax.set_title(label, fontsize=15, fontweight="bold", color=ink, pad=6)
+        ax.set_xlabel(r"$x_1$", fontsize=15, color=ink, labelpad=0)
+        ax.set_ylabel(r"$x_2$", fontsize=15, color=ink, labelpad=0)
+    fig.savefig(Path(__file__).resolve().parents[1] / "assets" / "sampling-comparison.png", dpi=210)
+    plt.close(fig)
 
 
 if __name__ == "__main__":

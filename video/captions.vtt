@@ -1,52 +1,40 @@
 WEBVTT
 
-00:00:00.550 --> 00:00:03.846
-How much can you learn from just sixty-four samples?
+00:00:00.292 --> 00:00:06.472
+Smarter Monte Carlo Sampling, by Fred J. Hickernell, Yuhan Ding, and Sou-Cheng Choi.
 
-00:00:04.546 --> 00:00:09.317
-Explore that question with Fred Hickernell and Yuhan Ding at Illinois Tech this summer.
+00:00:07.098 --> 00:00:09.750
+Can better sample points improve accuracy?
 
-00:00:12.550 --> 00:00:15.553
-Imagine a quarter circle inside a unit square.
+00:00:10.450 --> 00:00:16.166
+Suppose a simulation takes six inputs, uniformly distributed over the unit cube.
 
-00:00:16.253 --> 00:00:21.921
-To estimate its area, place sixty-four points in the square and count the ones inside the curve.
+00:00:16.733 --> 00:00:24.810
+Its expected output is the integral on the slide. Estimate it by running the simulation at each sample point and averaging the outputs.
 
-00:00:22.621 --> 00:00:25.868
-Fifty-five random points landed inside on the left.
+00:00:25.378 --> 00:00:30.596
+Each design has sixty-four points. We're seeing only their first two coordinates.
 
-00:00:26.568 --> 00:00:30.736
-On the right, the more evenly spread sample put fifty-one inside.
+00:00:31.164 --> 00:00:36.276
+The grid shows four locations because sixteen points overlap at each one in this view.
 
-00:00:31.436 --> 00:00:33.622
-Divide each count by sixty-four.
+00:00:36.843 --> 00:00:43.051
+Independent random points leave gaps and clusters. Low-discrepancy points spread out more evenly.
 
-00:00:34.322 --> 00:00:38.523
-The second estimate comes closer to the true area, pi over four.
+00:00:43.619 --> 00:00:47.750
+Which design gives the most accurate estimate for the same amount of work?
 
-00:00:39.223 --> 00:00:41.412
-Will that hold up on another problem?
+00:00:48.450 --> 00:00:55.562
+You'll spend ten weeks contributing to QMCPy, our open-source Python library for these simulations.
 
-00:00:43.550 --> 00:00:47.796
-Now imagine that each point represents an expensive simulation run.
+00:00:56.262 --> 00:01:01.987
+You might implement a sampling method, write tests to check it, and compare it with another method.
 
-00:00:48.496 --> 00:00:51.513
-How much accuracy could you gain with the same budget?
+00:01:02.687 --> 00:01:08.666
+Give them the same number of simulation runs. Does one consistently get closer to a known answer?
 
-00:00:52.213 --> 00:00:57.536
-You could change the number of points, try a different problem, and compare the errors.
+00:01:10.450 --> 00:01:18.964
+Bring your plots and questions to the research team. Together we'll look for patterns, discuss surprises, and decide what to try next.
 
-00:00:58.236 --> 00:01:03.423
-You'll have software to build on, with QMCPy in Python or GAIL in MATLAB.
-
-00:01:04.123 --> 00:01:09.725
-Your challenge is to explain when spreading points out helps, and where that advantage fades.
-
-00:01:12.550 --> 00:01:18.313
-Illinois Tech's Summer Undergraduate Research Experience runs for ten weeks in Chicago.
-
-00:01:19.013 --> 00:01:23.684
-Students receive five hundred fifty dollars a week and free campus housing.
-
-00:01:24.384 --> 00:01:28.522
-Visit the SURE program page to apply by January thirty-first.
+00:01:19.664 --> 00:01:25.274
+If the results support it, you could present the work at a conference or coauthor a research paper.
