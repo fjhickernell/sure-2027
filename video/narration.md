@@ -22,8 +22,8 @@ Over ten weeks, explore the frontiers of quasi-Monte Carlo accuracy, flexibility
 Add features and demos that will benefit future users.
 Train an AI to help practitioners use QMCPy with other packages.
 
-## 1:15–1:30 · What you’ll gain this summer
+## 1:15–1:30 · What you’ll gain in summer 2027
 
-Work with a team of students, alumni, and faculty.
-Learn how to write production-quality code.
-If your results are significant, you could present them at a conference or coauthor a paper.
+In summer 2027, work with students, alumni, and faculty.
+Write production-quality code and use AI to advance theory.
+Significant results could lead to a conference presentation or a coauthored paper.

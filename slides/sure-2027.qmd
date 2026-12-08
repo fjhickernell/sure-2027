@@ -31,14 +31,14 @@ For a uniform random point $\vX$ in $[0,1]^d$, our target and estimate are
 
 \begin{equation*}
 \mu = \Ex[f(\vX)] = \int_{[0,1]^d} f(\vx)\,\mathrm{d}\vx,
-\qquad \widehat{\mu}_n = \frac{1}{n}\sum_{i=1}^n f(\vx_i).
+\qquad \widehat{\mu}_n = \frac{1}{n}\sum_{i=1}^n f(\vx_i)
 \end{equation*}
 
 ::: {style="text-align: center"}
 ![](../assets/sampling-comparison.png){fig-alt="First two coordinates of 64 six-dimensional points. The regular grid projects to four locations, IID points leave gaps and clusters, and scrambled Sobol′ points cover the square more evenly." width="77%"}
 :::
 
-Each design has [64]{.alert} points in [six]{.alert} dimensions. Only the first two coordinates are shown.
+Each design has [64]{.alert} points in [six]{.alert} dimensions (only the first two coordinates are shown)
 
 ::: {.notes}
 0:10–0:37. The grid's 64 full points project to four positions. The first
@@ -49,7 +49,7 @@ predict the error for every integrand.
 
 ## What do $f$ and $\mu$ represent?
 
-- For inputs $\vx$, $f(\vx)$ is one model output
+- For input $\vx$, one model output is $f(\vx)$
 - The expected value $\mu=\Ex[f(\vX)]$ averages that output over possible inputs
 
 <div class="sure-applications">
@@ -67,24 +67,25 @@ predict the error for every integrand.
 
 ## Contribute to QMCPy
 
-QMCPy is an open-source Python library for Monte Carlo and quasi-Monte Carlo computation.
+QMCPy is an open-source Python library for Monte Carlo and quasi-Monte Carlo computation
 
-- [Explore]{.alert} the frontiers of quasi-Monte Carlo accuracy, flexibility, and applicability.
-- [Add]{.alert} features and demos that will benefit future users.
-- [Train]{.alert} an AI to help practitioners use QMCPy with other packages.
+- [Explore]{.alert} the frontiers of quasi-Monte Carlo accuracy, flexibility, and applicability
+- [Add]{.alert} features and demos that will benefit future users
+- [Train]{.alert} an AI to help practitioners use QMCPy with other packages
 
 ::: {.notes}
 0:56–1:15. Invite students to explore the mathematics, develop shared software, or investigate how an AI could help practitioners use QMCPy alongside other packages.
 :::
 
-## What you’ll gain this summer
+## What you’ll gain in summer 2027 {#what-youll-gain-this-summer}
 
-- [Work]{.alert} with a team of students, alumni, and faculty.
-- [Learn]{.alert} how to write production-quality code.
-- [Present and publish]{.alert} significant results.
+- [Work]{.alert} with a team of students, alumni, and faculty
+- [Learn]{.alert} how to write production-quality code
+- [Use]{.alert} AI to advance theory
+- [Present and publish]{.alert} significant results
 
 ::: {.key-point}
-Questions about the project? [hickernell@illinoistech.edu](mailto:hickernell@illinoistech.edu)
+Questions? Contact me at [hickernell@illinoistech.edu](mailto:hickernell@illinoistech.edu)
 :::
 
 ::: {.notes}

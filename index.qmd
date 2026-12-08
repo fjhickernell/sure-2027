@@ -28,7 +28,7 @@ Over ten weeks, you’ll contribute to [QMCPy](https://qmcpy.org/), our open-sou
 - **Add features and demos that will benefit future users.** Turn a research result into tested code and an example someone else can run.
 - **Train an AI to help practitioners use QMCPy with other packages.** Try it on a real integration task and check whether the code it suggests works.
 
-You’ll work with a team of students, alumni, and faculty. You’ll learn to write production-quality code by testing your changes and asking teammates to review them. If the research yields significant results, you may present them at a conference or co-author a paper.
+You’ll work with a team of students, alumni, and faculty. You’ll learn to write production-quality code by testing your changes and asking teammates to review them. You can also use AI to advance quasi-Monte Carlo theory by formulating conjectures and testing them against examples. If the research yields significant results, you may present them at a conference or co-author a paper.
 
 [Read the short project description.](project-description.txt)
 
