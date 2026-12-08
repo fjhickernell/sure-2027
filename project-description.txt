@@ -1,0 +1,7 @@
+Smarter Monte Carlo Sampling
+Illinois Tech · Summer Undergraduate Research Experience 2027
+Advisers: Fred Hickernell and Yuhan Ding
+
+If you can afford only 64 simulation runs, where should you sample? Think of estimating the area of a quarter disk by counting the points that land inside it. You could scatter points at random or deliberately spread them across the square. Both estimates cost the same. Which one can you trust, and how would you tell?
+
+In this project, you’ll investigate that question for integrals and expected values. Working in Python with QMCPy or in MATLAB with GAIL, you can compare sampling methods, measure how their errors change as the number of points grows, and explain where each method works well. One possible extension is to study problems whose largest values hide in a small part of the sampling region.

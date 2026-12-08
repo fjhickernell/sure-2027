@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #172e40;
+  --paper: #f9f6ee;
+  --accent: #006c69;
+  --mint: #8adbc9;
+  --line: #c9d1c8;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --sans: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1.06rem/1.56 var(--sans); }
+main { display: block; }
+header, section, nav, footer, figure { margin: 0; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #bb5519; outline-offset: 4px; }
+.wrap { width: min(1100px, 89%); margin-inline: auto; }
+.mast { border-bottom: 1px solid var(--line); }
+.mast .wrap, .mast nav { display: flex; align-items: center; gap: 1.5rem; }
+.mast .wrap { justify-content: space-between; padding: .95rem 0; }
+.mast a { color: var(--ink); text-decoration: none; font-size: .98rem; }
+.mast .wordmark { font-weight: 750; letter-spacing: .02em; }
+.mast nav a:hover, footer a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.13fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(2.8rem, 6.4vw, 5.6rem); }
+.kicker { color: var(--accent); font-weight: 700; font-size: .83rem; letter-spacing: .11em; text-transform: uppercase; margin: 0 0 .9rem; }
+h1, h2, h3 { text-wrap: balance; }
+h1, h2 { font-family: var(--serif); font-weight: 550; }
+h1 { font-size: clamp(3.15rem, 5.9vw, 5.4rem); line-height: .98; letter-spacing: -.055em; margin: 0 0 1.45rem; }
+h2 { font-size: clamp(2.05rem, 4vw, 3.3rem); letter-spacing: -.039em; line-height: 1.06; margin: 0 0 1rem; }
+h3 { font-size: 1.18rem; margin: 0 0 .5rem; }
+p { margin: 0 0 1rem; }
+.hero .lead { font-size: clamp(1.1rem, 1.55vw, 1.35rem); line-height: 1.46; max-width: 42ch; }
+.byline { font-size: .97rem; margin-bottom: 1.5rem; }
+.actions { display: flex; gap: .65rem 1.15rem; align-items: center; flex-wrap: wrap; }
+.primary { padding: .55rem 1rem; color: white; background: var(--accent); font-weight: bold; text-decoration: none; border-radius: .2rem; }
+.primary:hover { background: #004f50; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: .9rem; line-height: 1.4; color: #415665; padding-top: .7rem; }
+.band { border-top: 1px solid var(--line); padding-block: clamp(2.2rem, 4.8vw, 4rem); }
+.content-grid { display: grid; grid-template-columns: .74fr 1.26fr; gap: clamp(1rem, 5vw, 5rem); }
+.content-grid p { max-width: 60ch; }
+.media-band { background: var(--ink); color: #f9f6ee; }
+.media-band a, .media-band summary { color: var(--mint); }
+.media-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 2.6rem; align-items: start; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #102534; }
+details { margin-top: 1rem; }
+summary { cursor: pointer; text-decoration: underline; text-underline-offset: .2em; }
+details p { margin: .8rem 0 0; }
+.facts { border-top: 1px solid var(--line); margin: 0 0 1.4rem; }
+.facts div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; border-bottom: 1px solid var(--line); padding: .6rem 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+footer { padding: 1rem 0 1.6rem; color: #435564; border-top: 1px solid var(--line); font-size: .92rem; }
+.skip { position: absolute; top: -8rem; left: 1rem; padding: .35rem .8rem; z-index: 5; background: white; }
+.skip:focus { top: .5rem; }
+@media (max-width: 760px) {
+  .hero, .content-grid, .media-grid { grid-template-columns: 1fr; }
+  .hero { gap: 1.6rem; }
+  .mast .wrap, .mast nav { gap: .8rem; }
+  .content-grid, .media-grid { gap: .7rem; }
+}
+@media (max-width: 450px) {
+  .wrap { width: 90%; }
+  .mast a { font-size: .88rem; }
+  .facts div { grid-template-columns: 6.4rem 1fr; gap: .55rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.media-grid details h2 { font: bold 1rem/1.4 var(--sans); letter-spacing: normal; margin-top: 1.3rem; }

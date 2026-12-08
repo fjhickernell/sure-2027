@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+  resources:
+    - "assets/**"
+    - "slides/*.pdf"
+    - "video/*.mp4"
+    - "video/*.vtt"
+    - "project-description.txt"
+
+website:
+  title: "Illinois Tech SURE 2027"
+  site-url: "https://fjhickernell.github.io/sure-2027/"
+  search: false
+
+format:
+  html:
+    theme: none
+    minimal: true
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    html-math-method: plain
+    lang: en

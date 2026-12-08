@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:03.846
+How much can you learn from just sixty-four samples?
+
+00:00:04.546 --> 00:00:09.317
+Explore that question with Fred Hickernell and Yuhan Ding at Illinois Tech this summer.
+
+00:00:12.550 --> 00:00:15.553
+Imagine a quarter circle inside a unit square.
+
+00:00:16.253 --> 00:00:21.921
+To estimate its area, place sixty-four points in the square and count the ones inside the curve.
+
+00:00:22.621 --> 00:00:25.868
+Fifty-five random points landed inside on the left.
+
+00:00:26.568 --> 00:00:30.736
+On the right, the more evenly spread sample put fifty-one inside.
+
+00:00:31.436 --> 00:00:33.622
+Divide each count by sixty-four.
+
+00:00:34.322 --> 00:00:38.523
+The second estimate comes closer to the true area, pi over four.
+
+00:00:39.223 --> 00:00:41.412
+Will that hold up on another problem?
+
+00:00:43.550 --> 00:00:47.796
+Now imagine that each point represents an expensive simulation run.
+
+00:00:48.496 --> 00:00:51.513
+How much accuracy could you gain with the same budget?
+
+00:00:52.213 --> 00:00:57.536
+You could change the number of points, try a different problem, and compare the errors.
+
+00:00:58.236 --> 00:01:03.423
+You'll have software to build on, with QMCPy in Python or GAIL in MATLAB.
+
+00:01:04.123 --> 00:01:09.725
+Your challenge is to explain when spreading points out helps, and where that advantage fades.
+
+00:01:12.550 --> 00:01:18.313
+Illinois Tech's Summer Undergraduate Research Experience runs for ten weeks in Chicago.
+
+00:01:19.013 --> 00:01:23.684
+Students receive five hundred fifty dollars a week and free campus housing.
+
+00:01:24.384 --> 00:01:28.522
+Visit the SURE program page to apply by January thirty-first.
