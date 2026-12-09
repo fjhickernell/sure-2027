@@ -30,7 +30,9 @@ cp slides/_site/sure-2027.html _site/slides/
 
 To refresh the PDF after editing the deck, open the rendered slides in Chrome with `?print-pdf` appended to the URL. Print with background graphics enabled, browser headers and footers off, and save as `slides/sure-2027.pdf`.
 
-The current recording uses a computer-generated guide voice. To record a personal version, use the [recording card](video/recording-card.md) or press **S** in the HTML deck to open the same five cues in Presenter View. Share the audience window for the recording. Update the MP4, captions, transcript, and voice credit together.
+The SURE 2027 submission includes the bridge-simulation project description, the five-slide PDF, and Fred’s recorded introduction (2 minutes 9 seconds). The recruiting website hosts the captioned 90-second guide with computer-generated narration.
+
+For a new take, use the [recording card](video/recording-card.md) or press **S** in the HTML deck to open the same five cues in Presenter View. Share the audience window for the recording. When replacing the website video, update the MP4, captions, transcript, and voice credit together.
 
 To regenerate the guide recording on macOS with Poppler and FFmpeg, run these commands from the repository root after exporting the PDF:
 
